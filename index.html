@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello Creative Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <h2 class="logo">Hello Creative Studio</h2>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav" id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <img src="logo.png" alt="Hello Creative Studio Logo" class="hero-logo">
+            <h1>Welcome to Hello Creative Studio</h1>
+            <p>Dance • Music • Creativity • Passion</p>
+            <button onclick="scrollToSection('contact')">Join Us</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>
+                Hello Creative Studio is a vibrant space where creativity meets passion.
+                We offer professional training in dance, music, and performing arts
+                for all age groups.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+
+            <div class="service-box">
+                <div class="card">
+                    <h3>Dance Classes</h3>
+                    <p>Bharatanatyam, Western, Folk & More</p>
+                </div>
+
+                <div class="card">
+                    <h3>Music Training</h3>
+                    <p>Vocal, Keyboard, Guitar & Instruments</p>
+                </div>
+
+                <div class="card">
+                    <h3>Creative Workshops</h3>
+                    <p>Art, Performance & Cultural Programs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Hello Creative Studio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
